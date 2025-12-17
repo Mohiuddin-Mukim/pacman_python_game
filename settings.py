@@ -1,0 +1,25 @@
+SCREEN_WIDTH = 1000  # default windowed
+SCREEN_HEIGHT = 800
+TILE_SIZE = 36       # bigger tiles for better visibility
+FPS = 60
+
+PACMAN_MOVE_DELAY = 120
+GHOST_MOVE_DELAY = 420
+
+BASE_MAZE_ROWS = 12   # more balanced grid
+BASE_MAZE_COLS = 16
+MAZE_GROWTH = 2
+
+POWER_TIME = 6000
+SCATTER_TIME = 7000
+CHASE_TIME = 20000
+
+BLACK = (0, 0, 0)
+WHITE = (255, 255, 255)
+YELLOW = (255, 255, 0)
+
+NEON_BLUE = (0, 200, 255)
+BRICK_RED = (160, 50, 50)
+BRICK_DARK = (120, 30, 30)
+
+DEFAULT_LIVES = 3
